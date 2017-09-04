@@ -6,3 +6,6 @@ An authorized experimenter should be enabled to upload to the 5GinFIRE repositor
 
 Target service
 	Portal, OSM NS graphical descriptor
+
+Tracked by issues:
+* <https://github.com/5GinFIRE/eu.5ginfire.portal.web/issues/8>
