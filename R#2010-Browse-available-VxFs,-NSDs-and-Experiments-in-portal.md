@@ -4,4 +4,4 @@ Actor:Experimenter
 
 Description
 
-An experimenter can browse all available VxF descriptors and NSDs registered at the portal marketplace. It can browse its uploaded experiments or any publicly shared experiment descriptions.
+An experimenter can browse all available VxF descriptors and NSDs registered at the portal marketplace. He can browse his uploaded experiments or any publicly shared experiment descriptions.
